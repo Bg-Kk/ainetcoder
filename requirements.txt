@@ -1,0 +1,13 @@
+# 网页截图工具依赖
+# 安装命令: pip install -r requirements.txt
+
+# 方案一：Playwright（推荐）
+playwright>=1.40.0
+
+# 方案二：Selenium
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+
+# 通用工具
+requests>=2.31.0
+Pillow>=10.0.0
